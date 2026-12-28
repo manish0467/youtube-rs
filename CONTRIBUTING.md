@@ -1,4 +1,4 @@
-# Contributing to youtube-rs
+# Contributing to Rsht
 
 Thanks for helping out! Bug reports, ideas, fixes, features and translations are all welcome.
 
@@ -57,7 +57,7 @@ Pull requests get a `size:` label from the lines they change and `area:` labels 
 
 ## Translations
 
-Translations don't need Rust or a build. See [Translating youtube-rs](TRANSLATING.md).
+Translations don't need Rust or a build. See [Translating Rsht](TRANSLATING.md).
 
 ## Community and dependencies
 

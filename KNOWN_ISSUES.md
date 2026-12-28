@@ -1,10 +1,8 @@
-# Known issues in the desktop beta
+# Known issues
 
 ## Installation and updates
 
-- On newer Linux distributions the beta.5 AppImage may fail with missing FFmpeg libraries. Use the tarball with your distribution’s libmpv package. The next AppImage tries system libmpv.so.2 when bundled dependencies are missing.
-
-- While the repository is private, automatic update checks can fail even if you are signed in to GitHub in a browser. Download the matching package from [Releases](https://github.com/manish0467/youtube-rs/releases) with an authorized account and [verify it](docs/distribution.md#check-your-download).
+- On newer Linux distributions the beta.5 AppImage may fail with missing FFmpeg libraries. Use the tarball with your distribution’s libmpv package. The 0.5.0 AppImage tries system libmpv.so.2 when bundled dependencies are missing.
 - Playback.5 skips normal update checks. Upgrade manually on every platform. Its Arch and RPM prompts can also point to incorrect package names. Use the [Linux installation guide](docs/distribution.md#linux-packages) for the next upgrade. The updater fix takes effect once the new build is installed.
 - Windows downloads are unsigned. The Mac build is for Apple silicon and has an ad hoc signature without notarization. See [release verification](CODE_SIGNING.md).
 - If an older beta starts twice after an upgrade, check the OS startup list for duplicate entries pointing to this app. Keep entries for any separate music app you use.
