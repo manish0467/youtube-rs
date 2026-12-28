@@ -1,0 +1,7 @@
+check am if i'm ready for release
+
+---
+
+Clean up legacy media in site/public/, date CHANGELOG.md, and commit the local remediation changes.
+Rebuild the release draft from the clean commit so the binaries, source archive, notices, and checksums match.
+Run the D1 migration, deploy the Worker, and finish the manual Windows/Linux/macOS checks before publishing. Do this
