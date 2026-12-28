@@ -1,0 +1,18 @@
+install the app i wanna test the linux one
+
+---
+
+1. **Update GitHub "About" metadata (in GitHub UI — I can't edit repo settings via API):**
+   - **Description** (currently still mentions "Fast", SponsorBlock, InnerTube, and doesn't name Rsht): `Rsht — independent native desktop client for YouTube, YouTube Music, and Shorts, built with Rust, egui, and libmpv. Windows, macOS, and Linux. GPL-3.0-only.`
+   - **Homepage** (currently empty): `https://youtube-rs.gettarane.workers.dev/`
+   - **Topics** (currently empty): `rust`, `egui`, `libmpv`, `youtube`, `youtube-music`, `shorts`, `desktop-app`, `linux`, `windows`, `macos`, `gpl-3`, `open-source`, `rsht`
+2. **One small cleanup PR (I can open this for you right now if you want):**
+   - Update `README.md` install links (still pointing to `v0.5.0-beta.5` and referencing the old `youtube-rs` name/screenshots).
+   - Remove the stale "while the repository is private" line in `KNOWN_ISSUES.md`.
+   - Retitle `CONTRIBUTING.md` from "Contributing to youtube-rs" to Rsht.
+3. **Polish and publish `v0.5.0` draft release (in GitHub UI):**
+   - Retitle to `Rsht v0.5.0` and add short release notes (platforms, unsigned Windows / ad-hoc macOS notes, `GPL-3.0-only`, `ytm-rs` credit by `grapedjuice`, independent/unofficial disclaimer).
+   - Publish the draft, then test one download while logged out.
+4. **Quick optional wins (5 mins in GitHub Settings):**
+   - Upload `site/public/share.png` as the GitHub social preview (currently using GitHub's default card).
+   - Enable **Discussions** and add 3–5 `good first issue` starter issues.
