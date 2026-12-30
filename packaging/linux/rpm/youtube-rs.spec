@@ -2,7 +2,7 @@
 %global __os_install_post %{nil}
 %global _build_id_links none
 Name:           youtube-rs
-Version:        0.5.0~beta.5
+Version:        0.5.0
 Release:        1%{?dist}
 Summary:        Desktop player for YouTube and YouTube Music
 License:        GPL-3.0-only
@@ -19,7 +19,7 @@ A native Rust desktop client for watching videos, browsing Shorts and
 listening to music. This package uses the upstream x86_64 release binary.
 
 %prep
-echo 'ce00b2792c3f33c878bea1abf0b991b6e7bf9c37c2a35f482357abb30a1e58d1  %{SOURCE0}' | sha256sum -c -
+echo '497f6f18669d519578eeed125baa87c65ca3809e1b5c33db4d13ed1e349dc570  %{SOURCE0}' | sha256sum -c -
 %setup -q -n youtube-rs-linux-x86_64
 
 %install
